@@ -1,0 +1,73 @@
+body {
+  background-color: grey;
+  color: white;
+  font-family: monospace;
+}
+
+p {
+  font-size: 20px;
+}
+header {
+  text-align: center;
+  background-color: black;
+}
+nav {
+  padding: 10px;
+  background-color: black;
+  text-align: center;
+}
+
+li,
+dt {
+  font-size: 16px;
+  list-style-type: circle;
+}
+
+dd {
+  font-size: 14px;
+}
+a {
+  padding-left: 5px;
+  padding-right: 5px;
+  color: white;
+  font-size: 20px;
+}
+
+h2 {
+  background-color: black;
+  font-size: 28px;
+}
+
+h3 {
+  background-color: black;
+  font-size: 24px;
+}
+
+h4 {
+  background-color: black;
+  font-size: 20px;
+}
+
+mark {
+  background-color: white;
+}
+
+fieldset {
+  border-color: black;
+  color: white;
+}
+
+table,
+tr,
+th,
+td {
+  padding: 10px 5px;
+  border-collapse: collapse;
+  border-color: black;
+  border-style: solid;
+  text-align: center;
+}
+
+h1 {
+  font-size: 32px;
+}

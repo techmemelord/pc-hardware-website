@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="home.css" />
+    <title>Feedback | PC Components</title>
+  </head>
+  <body>
+    <header>
+      <h1>Feedback</h1>
+      <h2>Provide your feedback about this website here!</h2>
+    </header>
+    <nav>
+      <ul>
+        <li>
+          <a href="index.html">Home</a>
+        </li>
+        <li>
+          <a href="safety.html">PC Safety</a>
+        </li>
+        <li>
+          <a href="cases.html">PC Cases</a>
+        </li>
+        <li>
+          <a href="cooling.html">Cooling Systems</a>
+        </li>
+        <li>
+          <a href="power-supplies.html">Power Supplies</a>
+        </li>
+      </ul>
+    </nav>
+    <main>
+      <h3>
+        <mark>
+          <b
+            >WARNING! DO NOT PUT ANY OF YOUR PERSONAL INFORMATION INTO THIS
+            FORM! THIS IS ONLY MADE FOR A SCHOOL PROJECT!</b
+          >
+        </mark>
+      </h3>
+      <form id="Feedback-Form" name="Feedback-Form" method="get">
+        <fieldset form="Feedback-Form">
+          <legend>Personal Information</legend>
+          <label for="First-Name" id="FName-Label"
+            >First Name (Ex. John) [Required]:</label
+          >
+          <input type="text" id="First-Name" name="FName" required />
+          <br />
+          <label for="First-Name" id="MName-Label"
+            >Middle Name (Ex. Pablo)
+          </label>
+          <input type="text" id="Middle-Name" name="MName" />
+          <br />
+          <label for="Last-Name" id="Last-Name"
+            >Last Name (Ex. Thompson) [Required]:</label
+          >
+          <input type="text" id="Last-Name" name="LName" required />
+          <br />
+          <label for="Email" id="Email-Label"
+            >Email (Ex. CGodfrey@gmail.com) [Required]:</label
+          >
+          <input type="email" id="Email" name="Email" required />
+          <br />
+          <label for="Phone-Num" id="Phone-Num-Label"
+            >Phone Number (Ex. 1-555-555-555) [Required]:
+          </label>
+          <input type="tel" id="Phone-Num" name="Phone-Num" required />
+          <br />
+          <br />
+          <label for="Birthday" id="Birthday-Label"
+            >Birthday (Ex. October 11, 1969) [Required]:</label
+          >
+          <input type="date" id="Birthday" name="Birthday" required />
+        </fieldset>
+        <fieldset form="Feedback-Form">
+          <legend>Have you used this website before? [Required]</legend>
+          <label for="Used" id="Used-Label">Yes</label>
+          <input required type="radio" id="Used" name="Used" value="yes" />
+          <label for="Not-Used" id="Used-Not-Label">No</label>
+          <input required type="radio" id="Not-Used" name="Used" value="no" />
+        </fieldset>
+        <fieldset form="Feedback-Form">
+          <legend>
+            How interesting would you rate this website out of 4? [Required]
+          </legend>
+          <label for="Number" id="Number-4-Label"
+            >4 - Very Intersting and Useful</label
+          >
+          <input
+            type="radio"
+            id="Number-4"
+            name="Interest"
+            value="4"
+            required />
+          <br />
+          <label for="Number" id="Number-3-Label">3 - Interesting</label>
+          <input
+            type="radio"
+            id="Number-3"
+            name="Interest"
+            value="3"
+            required />
+          <br />
+          <label for="Number" id="Number-2-Label"
+            >2 - Somewhat Interesting</label
+          >
+          <input
+            type="radio"
+            id="Number-2"
+            name="Interest"
+            required
+            value="2" />
+          <br />
+          <label for="Number" id="Number-1-Label">1 - Not Interesting</label>
+          <input
+            type="radio"
+            id="Number-1"
+            name="Interest"
+            value="1"
+            required />
+        </fieldset>
+        <br />
+        <fieldset form="Feedback-Form">
+          <legend>Explanation for Rating</legend>
+          <label for="Reason-Selection" id="Reason-Label"
+            >Reason why it was / wasn't interesting</label
+          >
+          <select id="Reason-Selection" name="Reason">
+            <option value="Topic">Topic was / wasn't interesting</option>
+            <option value="Info">Information was / wasn't interesting</option>
+            <option value="Visuals">
+              There was / wasn't enough visual examples
+            </option>
+            <option value="InfoAmount">
+              There was / wasn't enough information
+            </option>
+            <option value="Other">Other</option>
+          </select>
+          <br />
+          <label for="Improvement" id="Improvement-Label"
+            >What do you want us to improve if it wasn't interesting? (Insert
+            what you want us to improve in the textbox below)</label
+          >
+          <br />
+          <textarea
+            name="Improvement"
+            id="Improvement"
+            cols="25"
+            rows="5"></textarea>
+        </fieldset>
+        <fieldset form="Feedback-Form">
+          <legend>Random Information</legend>
+          <label for="Fav-Colour">Favorite Color: (Required)</label>
+          <br />
+          <input type="color" name="Fav-Colour" id="Fav-Colour" />
+          <br />
+          <label for="Fav-Number">Favorite Number: (Required)</label>
+          <br />
+          <input type="number" name="Fav-Number" id="Fav-Number" />
+          <br />
+          <label for="Secret-Code">Type in a secret code! (Required)</label>
+          <br />
+          <input
+            type="password"
+            name="Secret-Code"
+            id="Secret-Code"
+            minlength="10" />
+        </fieldset>
+        <fieldset form="Feedback-Form">
+          <legend>External Information</legend>
+          <label for="Condition-Agree" id="Condition-Agree-Label"
+            >Do you agree to sharing the information you put on this form to
+            improve the website&#8217;s experience?</label
+          >
+          <br />
+          <input type="checkbox" id="Condition-Agree" name="Condition-Agree" />
+          <br />
+          <label for="Comment-Box" id="Comment-Label"
+            >Any comments or suggestions about our website? (Insert your comment
+            and suggestion in the textbox below)</label
+          >
+          <br />
+          <textarea id="Comment-Box" name="Comment"></textarea>
+        </fieldset>
+        <br />
+        <fieldset form="Feedback-Form">
+          <input
+            type="submit"
+            value="Submit Your Feedback!"
+            id="Feedback-Form-Submit" />
+          <input
+            type="reset"
+            value="Reset Your Form!"
+            id="Feedback-Form-Reset" />
+        </fieldset>
+      </form>
+    </main>
+  </body>
+</html>
